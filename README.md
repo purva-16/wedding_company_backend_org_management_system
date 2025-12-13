@@ -1,7 +1,7 @@
 # Organization Management Service
 
-**Full-Stack Multi-Tenant Application with Integrated Frontend**
-*Backend Internship Assignment*
+**Full-Stack Multi-Tenant Application with Integrated Frontend**  
+*Backend Internship Assignment – Wedding Company Project*
 
 ---
 
@@ -9,6 +9,7 @@
 
 This project is a **complete full-stack, multi-tenant organization management system** built using a Django backend with an integrated frontend interface. It enables multiple organizations to operate within the same application while ensuring **strict data isolation** through dynamically created MongoDB collections.
 
+---
 ### Key Features
 
 * **Full-Stack Application**: Fully integrated frontend served directly by Django
