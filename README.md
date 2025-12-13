@@ -10,6 +10,13 @@
 This project is a **complete full-stack, multi-tenant organization management system** built using a Django backend with an integrated frontend interface. It enables multiple organizations to operate within the same application while ensuring **strict data isolation** through dynamically created MongoDB collections.
 
 ---
+
+## Provided Documents
+- [Main Document](./MainDocument.pdf)
+- [Design Choices Document](./DesignChoices.pdf)
+
+---
+
 ### Key Features
 
 * **Full-Stack Application**: Fully integrated frontend served directly by Django
